@@ -1,7 +1,10 @@
 {
   "is_active": true,
   "latest_version": "1.0.0",
-  "download_url": "https://github.com/ruxx1aaa-lang/WerjoPUBG/releases/download/v1.0.0/werjoLITE.exe",
-  "shutdown_message": "Server offline",
-  "allowed_hwids": [],
+  "download_url": "",
+  "shutdown_message": "werjoLITE is currently offline. Contact support on Discord.",
+  "allowed_hwids": [
+    "F72ACD0DDB5314DF4C53BE9E6CE7228A6E9B784E17ECE3D1463831887F9F684D"
+  ],
   "banned_hwids": []
+}
